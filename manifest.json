@@ -1,0 +1,16 @@
+{
+    "name": "Repertório Rebob.ini",
+    "short_name": "Repertório Rebob.ini",
+    "display": "fullscreen",
+    "orientation": "landscape",
+    "start_url": "/Rebob.ini/",
+    "theme_color": "#666666",
+    "background_color": "#131313",
+    "icons": [
+        {
+            "src": "android-chrome-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        }
+    ]
+}
